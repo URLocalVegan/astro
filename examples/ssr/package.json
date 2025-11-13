@@ -14,7 +14,7 @@
   "dependencies": {
     "@astrojs/node": "^6.0.3",
     "@astrojs/svelte": "^4.0.3",
-    "astro": "^3.4.0",
+    "astro": "^5.15.6",
     "svelte": "^4.2.0"
   }
 }
