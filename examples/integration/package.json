@@ -15,7 +15,7 @@
   ],
   "scripts": {},
   "devDependencies": {
-    "astro": "^3.4.0"
+    "astro": "^5.15.6"
   },
   "peerDependencies": {
     "astro": "^3.0.0"
